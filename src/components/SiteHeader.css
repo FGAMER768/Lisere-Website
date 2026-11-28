@@ -160,12 +160,6 @@
   text-decoration: none;
 }
 
-.site-header a,
-.site-header summary,
-.site-header button {
-  -webkit-tap-highlight-color: transparent;
-}
-
 .site-header__menu:active {
   transform: scale(0.97);
 }

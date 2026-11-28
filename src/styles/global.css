@@ -6,6 +6,7 @@
 
 html {
   -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header-height) + 2rem);
   scrollbar-color: var(--line-strong) transparent;
@@ -104,12 +105,6 @@ a {
 a:hover {
   color: var(--accent-deep);
   text-decoration-color: currentColor;
-}
-
-button,
-summary,
-input {
-  -webkit-tap-highlight-color: transparent;
 }
 
 button {
