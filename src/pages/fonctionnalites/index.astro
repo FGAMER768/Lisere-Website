@@ -256,8 +256,10 @@ const formatRows = formats.map((row) => ({ label: row.label, value: row.value })
         dédiée, et Lisere Classic applique le même choix en D3D12. La note du
         moteur nomme le GPU réellement utilisé ou la raison du repli CPU ;
         <code>LISERE_CLASSIC_GPU</code> et <code>LISERE_DML_ADAPTER</code> forcent
-        un adaptateur. RIFE est limité au ×2 ; BasicVSR++ et la restauration de
-        visages ne sont pas intégrés.
+        un adaptateur. Un modèle qui agrandit reçoit la Netteté après l’inférence ;
+        la récupération des détails, calibrée en pixels source, reste réservée au ×1
+        et un avertissement le signale. RIFE est limité au ×2 ; BasicVSR++ et la
+        restauration de visages ne sont pas intégrés.
       </p>
     </div>
   </section>

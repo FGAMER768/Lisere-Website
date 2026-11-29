@@ -12,6 +12,7 @@ export const imagePoints = [
   'Trois modes de comparaison : séparateur, image seule et côte à côte.',
   'Zoom synchronisé et déplacement dans l’image agrandie.',
   'Renforcement des visages YuNet, sans ajouter de grain au fond.',
+  'Netteté appliquée après le modèle neuronal, détails réservés aux moteurs ×1, avec avertissement sinon.',
   'Preset complet en JSON : curseurs, colorimétrie, moteur et visages.',
   'Choix Aucun (sans moteur) : le redimensionnement, la colorimétrie et l’export continuent de fonctionner.',
 ] as const;
@@ -102,6 +103,12 @@ export const engines = [
     kind: 'ONNX',
     description:
       'Super-résolution générale en RVB : la couleur est reconstruite avec la netteté, sur des tuiles de taille libre, puis ramenée à la résolution de sortie choisie.',
+  },
+  {
+    name: 'Real-HAT-GAN ×4 (photo)',
+    kind: 'ONNX · photo',
+    description:
+      'Le modèle le plus fin du catalogue : texture réelle sur les pores, les poils et les fibres, en tuiles de 256 px alignées sur 16. Réservé à la page Image, à environ sept minutes par mégapixel.',
   },
   {
     name: 'Anime ×4 (Real-ESRGAN 6B)',

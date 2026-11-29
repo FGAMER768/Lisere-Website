@@ -18,12 +18,12 @@ export const site = {
 } as const;
 
 export const release = {
-  version: '1.6.2',
-  date: '26 novembre 2026',
-  installerSize: '211,3 Mo',
-  zipSize: '208,7 Mo',
-  installerHash: 'a34b74c527fbf05e485cf40b247c7c849005ef645ac6c354ba7869bd8929dd44',
-  zipHash: '71291c3e3f2e0da3403cc0730b09fb1ca39eb74c2e42b922e681b0b8602523be',
+  version: '1.6.3',
+  date: '29 novembre 2026',
+  installerSize: '286,9 Mo',
+  zipSize: '284,2 Mo',
+  installerHash: 'b4baa77c07bd214fec873c23917d1c2f39c53209990d86cc3acb48e8139aee73',
+  zipHash: '261b1d0bf5bb5a1bbc3f5669952d9dfa93eca788a31b472f7a7e9fe5f2a0d687',
 } as const;
 
 export const nav = [
